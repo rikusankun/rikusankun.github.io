@@ -1,11 +1,14 @@
-# Lu Shanjun's Blog
+# 陆间山舍
 
-[English](README.md) | [中文](README_zh.md)
+*Lu Shanjun's Blog*
 
-A static blog built with [Hugo](https://gohugo.io/) and the [Stack](https://github.com/CaiJimmy/hugo-theme-stack) theme, automatically linted, built and deployed to GitHub Pages via GitHub Actions.
+[English](README.md) | [中文](README_ZH.md)
+
+陆间山舍 is the personal blog of 陆山君 (Riku Sankun). Built with [Hugo](https://gohugo.io/) and the [Stack](https://github.com/CaiJimmy/hugo-theme-stack) theme, automatically linted, built and deployed to GitHub Pages via GitHub Actions.
 
 - Live site: <https://rikusankun.github.io/>
 - Repository: <https://github.com/rikusankun/rikusankun.github.io>
+- Site title: 陆间山舍 (Lu Jian Shan She, literally "a mountain lodge in the Lu hills")
 - Tagline: 总有一天我会再见到你 · 创造永不落幕
 
 ## Requirements
