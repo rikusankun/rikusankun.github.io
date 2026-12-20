@@ -2,7 +2,7 @@
 # 站点基础配置（Hugo + Stack 主题）
 # ============================================
 baseURL = 'https://rikusankun.github.io/'
-title = '陆山君的博客'
+title = '陆间山舍'
 theme = 'stack'
 locale = 'zh-CN'
 defaultContentLanguage = 'zh'
