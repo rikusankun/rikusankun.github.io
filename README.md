@@ -1,6 +1,6 @@
 # Lu Shanjun's Blog
 
-[English](README.md) | [中文](readme_zh.md)
+[English](README.md) | [中文](README_zh.md)
 
 A static blog built with [Hugo](https://gohugo.io/) and the [Stack](https://github.com/CaiJimmy/hugo-theme-stack) theme, automatically linted, built and deployed to GitHub Pages via GitHub Actions.
 
