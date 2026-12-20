@@ -1,11 +1,12 @@
-# 陆山君的博客
+# 陆间山舍
 
-[中文](readme_zh.md) | [English](README.md)
+[中文](README_ZH.md) | [English](README.md)
 
-基于 [Hugo](https://gohugo.io/) + [Stack](https://github.com/CaiJimmy/hugo-theme-stack) 主题的静态博客，由 GitHub Actions 自动完成质量检查、构建并发布到 GitHub Pages。
+陆间山舍是陆山君（Riku Sankun）的个人博客，基于 [Hugo](https://gohugo.io/) + [Stack](https://github.com/CaiJimmy/hugo-theme-stack) 主题的静态博客，由 GitHub Actions 自动完成质量检查、构建并发布到 GitHub Pages。
 
 - 线上地址：<https://rikusankun.github.io/>
 - 仓库地址：<https://github.com/rikusankun/rikusankun.github.io>
+- 站名：陆间山舍
 - 副标题：总有一天我会再见到你 · 创造永不落幕
 
 ## 环境要求
