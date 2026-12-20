@@ -1,13 +1,9 @@
 ---
 title: 关于
+slug: about
 description: 关于「陆间山舍」，和写它的人
 date: 2025-12-07
 lastmod: 2026-12-21
-menu:
-  main:
-    weight: -90
-    params:
-      icon: user
 ---
 
 写这篇的时候，窗外下着小雨。我在书桌前坐了一会儿，屏幕还亮着，旁边放着一张听了很多年的旧唱片。
