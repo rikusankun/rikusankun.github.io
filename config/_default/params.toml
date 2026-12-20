@@ -17,7 +17,7 @@ SortBy         = "default"
   compact = false
   emoji   = "🍃"
   subtitle = "总有一天我会再见到你 · 创造永不落幕"
-  avatar  = "images/avatar.svg"
+  avatar  = "https://aka.doubaocdn.com/s/GbSQYwqMdS"
 
 [article]
   headingAnchor = true
