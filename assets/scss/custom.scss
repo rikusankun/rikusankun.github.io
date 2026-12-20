@@ -1,0 +1,6 @@
+// 头像原图多为竖图，圆形头像按比例裁剪，避免被拉伸变形
+.site-avatar .site-logo {
+  object-fit: cover;
+  object-position: center 28%;
+  background-color: var(--card-background);
+}
