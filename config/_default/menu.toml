@@ -14,7 +14,7 @@
   weight     = 20
 
   [main.params]
-    icon = "archive"
+    icon = "archives"
 
 [[main]]
   identifier = "categories"
@@ -23,7 +23,7 @@
   weight     = 30
 
   [main.params]
-    icon = "category"
+    icon = "categories"
 
 [[main]]
   identifier = "tags"
