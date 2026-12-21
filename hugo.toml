@@ -8,6 +8,9 @@ locale = 'zh-CN'
 defaultContentLanguage = 'zh'
 hasCJKLanguage = true
 
+# 站点时区统一为北京时间，日期解析与页面输出均按 Asia/Shanghai 处理
+timeZone = 'Asia/Shanghai'
+
 # 生成 robots.txt，利于搜索引擎收录
 enableRobotsTXT = true
 
