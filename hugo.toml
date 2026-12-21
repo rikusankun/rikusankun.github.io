@@ -10,6 +10,7 @@ hasCJKLanguage = true
 
 # 站点时区统一为北京时间，日期解析与页面输出均按 Asia/Shanghai 处理
 timeZone = 'Asia/Shanghai'
+# 注意：新文章的 date 要写早于或等于当前北京时间；写成未来时间会被 Hugo 当作未发布文章，不生成页面。
 
 # 生成 robots.txt，利于搜索引擎收录
 enableRobotsTXT = true
