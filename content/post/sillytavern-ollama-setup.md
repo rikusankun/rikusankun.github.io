@@ -1,8 +1,8 @@
 ---
 title: SillyTavern 接入 Ollama 新手流程
 slug: sillytavern-ollama-setup
-date: 2026-12-22
-lastmod: 2026-12-22
+date: 2026-12-21
+lastmod: 2026-12-21
 draft: false
 description: 从安装 Node.js、Ollama 到 SillyTavern 连接本地模型，整理一套可分步验证的搭建流程。
 categories: ["技术实现"]
