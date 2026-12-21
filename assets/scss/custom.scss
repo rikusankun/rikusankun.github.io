@@ -1,6 +1,319 @@
-// 头像原图多为竖图，圆形头像按比例裁剪，避免被拉伸变形
+// 陆间山舍 · Vivia / Fuwari 风格微调（基于 Stack，不换引擎）
+
+:root {
+  --body-background: #eef2f8;
+  --accent-color: #3f8cff;
+  --accent-color-darker: #2f74e0;
+  --accent-color-text: #fff;
+  --body-text-color: #4a5364;
+  --card-background: #ffffff;
+  --card-text-color-main: #1f2633;
+  --card-text-color-secondary: #6b7486;
+  --card-text-color-tertiary: #8a93a6;
+  --card-separator-color: rgba(31, 38, 51, 0.07);
+  --card-border-radius: 14px;
+  --card-padding: 22px;
+  --section-separation: 28px;
+  --article-line-height: 1.95;
+  --blockquote-background-color: #f1f5fb;
+  --tag-border-radius: 6px;
+  --shadow-l1: 0 4px 16px rgba(32, 48, 80, 0.06), 0 0 1px rgba(32, 48, 80, 0.1);
+  --shadow-l2: 0 10px 28px rgba(32, 48, 80, 0.08), 0 0 1px rgba(32, 48, 80, 0.1);
+}
+
+:root[data-scheme="dark"] {
+  --body-background: #151824;
+  --accent-color: #6aa9ff;
+  --accent-color-darker: #4d8fe8;
+  --accent-color-text: #0f1320;
+  --body-text-color: #aab3c5;
+  --card-background: #1e2233;
+  --card-background-selected: #262b40;
+  --card-text-color-main: #e8ecf6;
+  --card-text-color-secondary: #9aa4b8;
+  --card-text-color-tertiary: #7c869b;
+  --card-separator-color: rgba(255, 255, 255, 0.07);
+  --blockquote-background-color: #242a3d;
+  --shadow-l1: 0 4px 16px rgba(0, 0, 0, 0.25), 0 0 1px rgba(255, 255, 255, 0.04);
+  --shadow-l2: 0 10px 28px rgba(0, 0, 0, 0.32), 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+body {
+  background-image: radial-gradient(circle at 15% 0%, rgba(106, 169, 255, 0.08), transparent 45%);
+}
+
+// 首页横幅
+.vivia-banner {
+  position: relative;
+  height: 260px;
+  border-radius: var(--card-border-radius);
+  overflow: hidden;
+  margin-bottom: var(--section-separation);
+  box-shadow: var(--shadow-l1);
+}
+.vivia-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 26%;
+  display: block;
+}
+.vivia-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(15, 20, 35, 0.45), rgba(15, 20, 35, 0.05) 60%);
+}
+.vivia-banner-text {
+  position: absolute;
+  left: 24px;
+  bottom: 20px;
+  z-index: 1;
+  color: #fff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+.vivia-banner-text .t1 { font-size: 1.8rem; font-weight: 700; line-height: 1.2; }
+.vivia-banner-text .t2 { font-size: 1.2rem; opacity: 0.85; margin-top: 4px; }
+
+// 文章卡片
+.article-list article {
+  border-radius: var(--card-border-radius);
+  box-shadow: var(--shadow-l1);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.article-list article:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-l2);
+}
+.article-list .article-category a {
+  background-color: var(--accent-color) !important;
+  color: #fff !important;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.article-list .article-title {
+  border-left: 4px solid var(--accent-color);
+  padding-left: 12px;
+  line-height: 1.35;
+}
+.article-list .article-title a {
+  color: var(--card-text-color-main);
+}
+.article-list .article-subtitle {
+  color: var(--card-text-color-secondary);
+  font-weight: 400;
+  line-height: 1.7;
+}
+.article-list .article-tags a {
+  background: color-mix(in srgb, var(--accent-color) 14%, transparent);
+  color: var(--accent-color);
+  border-radius: 6px;
+  padding: 1px 9px;
+  margin-right: 6px;
+  font-size: 1.25rem;
+}
+
+// 侧栏与正文
+.left-sidebar > .site-brand {
+  font-size: 1.35rem;
+  letter-spacing: 0.2em;
+  color: var(--accent-color);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+@media (min-width: 768px) {
+  .left-sidebar > .site-brand {
+    margin-bottom: calc(12px - var(--sidebar-element-separation));
+  }
+}
+.left-sidebar > .site-brand a { color: inherit; }
+.sidebar .site-name { letter-spacing: 0.06em; }
+.article-content { letter-spacing: 0.015em; }
+.article-content p { margin: 1.15em 0; }
+.article-content blockquote { border-left-color: var(--accent-color); }
+.article-content a { color: var(--accent-color); }
+
 .site-avatar .site-logo {
   object-fit: cover;
   object-position: center 28%;
   background-color: var(--card-background);
+}
+
+// 侧栏社交链接：图标旁显示用户名
+.menu-social li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+}
+.menu-social .social-name {
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--card-text-color-secondary);
+  letter-spacing: 0.02em;
+}
+.menu-social li a:hover .social-name {
+  color: var(--accent-color);
+}
+
+// 分类胶囊（归档 / 分类页顶部），改成自动换行的小胶囊，去掉横向滚动条
+.subsection-list {
+  overflow-x: visible !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  margin-bottom: 0 !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  .article-list--tile {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: auto !important;
+    padding: 4px 0 10px !important;
+  }
+
+  article {
+    width: auto !important;
+    height: auto !important;
+    min-width: 0;
+    flex-shrink: 0;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent-color) 12%, transparent);
+    box-shadow: none !important;
+    overflow: visible;
+    transition: background 0.18s ease;
+  }
+
+  article:hover {
+    background: color-mix(in srgb, var(--accent-color) 22%, transparent);
+    transform: none;
+    box-shadow: none !important;
+  }
+
+  article a {
+    display: block;
+  }
+
+  .article-details {
+    padding: 7px 16px !important;
+  }
+
+  .article-title {
+    border-left: none !important;
+    padding-left: 0 !important;
+    margin: 0 !important;
+    font-size: 1.35rem !important;
+    line-height: 1.4;
+    color: var(--accent-color) !important;
+  }
+}
+
+// 分类 / 标签总览页
+.taxonomy-header {
+  margin-bottom: 18px;
+}
+.taxonomy-header .section-title {
+  margin-bottom: 4px;
+}
+.taxonomy-subtitle {
+  color: var(--card-text-color-secondary);
+  font-size: 1.35rem;
+  margin: 0;
+}
+.taxonomy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+  margin-bottom: var(--section-separation);
+}
+.taxonomy-card {
+  background: var(--card-background);
+  border-radius: var(--card-border-radius);
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-l1);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.taxonomy-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-l2);
+  border-color: color-mix(in srgb, var(--accent-color) 35%, transparent);
+}
+.taxonomy-card a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+  color: var(--card-text-color-main);
+  text-decoration: none;
+}
+.taxonomy-card-name {
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.3;
+  border-left: 4px solid var(--accent-color);
+  padding-left: 10px;
+}
+.taxonomy-card-count {
+  font-size: 1.25rem;
+  color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color) 12%, transparent);
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+
+// 页脚右侧联系方式
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-meta {
+  min-width: 200px;
+}
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: var(--card-text-color-secondary);
+  text-align: right;
+  margin-left: auto;
+}
+.footer-contact a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+.footer-contact a .icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex-shrink: 0;
+}
+.footer-contact a:hover {
+  color: var(--accent-color);
+}
+@media (max-width: 767px) {
+  .footer-contact {
+    text-align: left;
+    margin-left: 0;
+  }
+  .footer-contact a {
+    justify-content: flex-start;
+  }
 }

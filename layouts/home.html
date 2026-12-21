@@ -1,0 +1,24 @@
+{{ define "main" }}
+    {{- $paginator := partial "helper/paginator.html" . -}}
+
+    <div class="vivia-banner">
+        <img src="/images/avatar.png" alt="陆间山舍">
+        <div class="vivia-banner-text">
+            <div class="t1">陆间山舍</div>
+            <div class="t2">总有一天我会再见到你 · 创造永不落幕</div>
+        </div>
+    </div>
+
+    <section class="article-list">
+        {{ range $index, $element := $paginator.Pages }}
+            {{ partial "article-list/default" . }}
+        {{ end }}
+    </section>
+
+    {{- partial "pagination.html" . -}}
+    {{- partial "footer/footer" . -}}
+{{ end }}
+
+{{ define "right-sidebar" }}
+    {{ partial "sidebar/right.html" (dict "Context" . "Scope" "homepage") }}
+{{ end }}

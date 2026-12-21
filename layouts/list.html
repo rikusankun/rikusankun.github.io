@@ -1,0 +1,96 @@
+{{ define "main" }}
+    {{- if eq .Kind "taxonomy" -}}
+        {{- $isCategory := eq .Data.Plural "categories" -}}
+        <header class="taxonomy-header">
+            <h2 class="section-title">{{ if $isCategory }}分类{{ else if eq .Data.Plural "tags" }}标签{{ else }}{{ .Title }}{{ end }}</h2>
+            <p class="taxonomy-subtitle">共 {{ len .Data.Terms }} 个{{ if $isCategory }}分类{{ else }}标签{{ end }}</p>
+        </header>
+
+        <section class="taxonomy-grid">
+            {{ range .Data.Terms.ByCount }}
+                <article class="taxonomy-card">
+                    <a href="{{ .Page.RelPermalink }}">
+                        <span class="taxonomy-card-name">{{ .Page.Title }}</span>
+                        <span class="taxonomy-card-count">{{ .Count }} 篇</span>
+                    </a>
+                </article>
+            {{ end }}
+        </section>
+    {{- else -}}
+        <header>
+            <h3 class="section-title">
+                {{ if eq .Parent (.GetPage "/") }}
+                    {{ T "list.section" }}
+                {{ else }}
+                    {{ .Parent.Title }}
+                {{ end }}
+            </h3>
+
+            <div class="section-card">
+                <div class="section-details">
+                    <h3 class="section-count">{{ T "list.page" (len .Pages) }}</h3>
+                    <h1 class="section-term">{{ .Title }}</h1>
+                    {{ with .Params.description }}
+                        <h2 class="section-description">{{ . }}</h2>
+                    {{ end }}
+                </div>
+
+                {{- $image := partial "helper/image" (dict "Image" .Params.image "Resources" .Resources "Context" .) -}}
+                {{ if $image }}
+                    <div class="section-image">
+                        {{ partial "helper/thumbnail-image" (dict
+                            "Resource" $image.Resource
+                            "Width" 60
+                            "Height" 60
+                            "Resize" .Site.Params.ImageProcessing.Thumbnail.Enabled
+                            "Attributes" (dict
+                                "src" $image.Permalink
+                                "alt" .Title
+                                "loading" "lazy"
+                                "width" $image.Width
+                                "height" $image.Height
+                            )
+                        ) }}
+                    </div>
+                {{ end }}
+            </div>
+        </header>
+
+        {{- $pages := partial "helper/pages.html" . -}}
+        {{- $subsections := .Sections -}}
+
+        {{- if and (eq (len $pages) (len $subsections)) (eq $pages $subsections) -}}
+            {{- $subsections = slice -}}
+        {{- end -}}
+
+        {{- with $subsections -}}
+            <aside>
+                <h2 class="section-title">{{ T "list.subsection" (len $subsections) }}</h2>
+                <div class="subsection-list">
+                    <div class="article-list--tile">
+                        {{ range . }}
+                            {{ partial "article-list/tile" . }}
+                        {{ end }}
+                    </div>
+                </div>
+            </aside>
+        {{- end -}}
+
+        {{ $paginator := partial "helper/paginator.html" . }}
+        {{ with $paginator }}
+            <section class="article-list--compact">
+                {{ range .Pages }}
+                    {{ partial "article-list/compact" . }}
+                {{ end }}
+            </section>
+        {{ end }}
+
+        {{- partial "pagination.html" . -}}
+    {{- end -}}
+
+    {{ partial "footer/footer" . }}
+{{ end }}
+
+{{ define "right-sidebar" }}
+    {{ partial "sidebar/right.html" (dict "Context" . "Scope" "homepage") }}
+{{ end }}

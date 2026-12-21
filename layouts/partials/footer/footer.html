@@ -1,0 +1,46 @@
+{{- $ThemeVersion := "4.0.4" -}}
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-meta">
+            <section class="copyright">
+                &copy;
+                {{ if and (.Site.Params.footer.since) (ne .Site.Params.footer.since (int (now.Format "2006"))) }}
+                    {{ .Site.Params.footer.since }} -
+                {{ end }}
+                {{ now.Format "2006" }} {{ default .Site.Title .Site.Copyright }}
+            </section>
+
+            <section class="powerby">
+                {{ with .Site.Params.footer.customText }}
+                    {{ . | safeHTML }} <br/>
+                {{ end }}
+
+                {{- $Generator := `<a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a>` -}}
+                {{- $Theme := printf `<b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="%s">Stack</a></b>` $ThemeVersion -}}
+                {{- $DesignedBy := `<a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>` -}}
+
+                {{ T "footer.builtWith" (dict "Generator" $Generator) | safeHTML }} <br />
+                {{ T "footer.designedBy" (dict "Theme" $Theme "DesignedBy" $DesignedBy) | safeHTML }}
+            </section>
+        </div>
+
+        <div class="footer-contact">
+            <a href="https://github.com/rikusankun" target="_blank" rel="me">
+                {{ partial "helper/icon" "brand-github" }}
+                <span>GitHub · rikusankun</span>
+            </a>
+            <a href="mailto:lushanjun@hotmail.com">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-mail" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"/><path d="M3 7l9 6l9 -6"/></svg>
+                <span>lushanjun@hotmail.com</span>
+            </a>
+            <a href="mailto:lushanjun@proton.me">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-mail" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"/><path d="M3 7l9 6l9 -6"/></svg>
+                <span>lushanjun@proton.me</span>
+            </a>
+            <a href="mailto:lushanjun1127@gmail.com">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-mail" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"/><path d="M3 7l9 6l9 -6"/></svg>
+                <span>lushanjun1127@gmail.com</span>
+            </a>
+        </div>
+    </div>
+</footer>
