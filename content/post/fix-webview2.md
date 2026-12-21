@@ -149,3 +149,8 @@ Write-Host "建议重启电脑后，再尝试打开需要 WebView2 的应用（�
 ```
 
 脚本跑完后重启电脑，再打开需要 WebView2 的应用（如 Teams）验证。
+
+## 相关文章
+
+- [一键重置 OneDrive 同步状态](/p/fix-onedrive-sync/)
+- [开启 Windows 卓越性能电源计划](/p/windows-ultimate-performance/)

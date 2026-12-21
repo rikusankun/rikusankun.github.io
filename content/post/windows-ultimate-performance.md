@@ -18,3 +18,8 @@ CMD管理员身份运行
 "%SystemRoot%\System32\powercfg.exe" /setactive f9608da2-0692-4c54-8d53-eff3b6f8b3ba
 [切换至卓越电源计划]
 ```
+
+## 相关文章
+
+- [一键重置 OneDrive 同步状态](/p/fix-onedrive-sync/)
+- [微软 Edge WebView2 问题处理一条龙脚本](/p/fix-webview2/)
