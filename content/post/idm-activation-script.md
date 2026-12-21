@@ -3,7 +3,7 @@ title: 'IDM注册机'
 slug: idm-activation-script
 date: 2025-07-23T05:49:20+08:00
 lastmod: 2025-12-08T17:55:00+08:00
-draft: false
+draft: true
 description: 原样存档一份 IDM 激活与试用期冻结的批处理脚本。
 categories: ['资源分享']
 tags: ['Windows', '批处理']
