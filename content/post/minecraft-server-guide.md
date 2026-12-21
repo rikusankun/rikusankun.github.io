@@ -2,11 +2,11 @@
 title: '从零搭建 Minecraft Java 版服务器'
 slug: minecraft-server-guide
 date: 2026-01-01T09:57:00+08:00
-lastmod: 2026-12-21T00:00:00+09:00
+lastmod: 2026-12-22
 draft: false
 description: 从 Java、服务端核心、启动脚本、公网联机到基础性能调优，整理 Minecraft 自建服的完整流程。
 categories: ['技术实现']
-tags: ['游戏', '我的世界']
+tags: ['游戏', 'Minecraft']
 ---
 
 和朋友一起玩 Minecraft，自建服的好处是地图、插件、备份和重启时间都由自己控制。但第一次开服容易卡在 Java 版本、端口、公网 IP 和服务端核心选择上。这篇按实际操作顺序整理，适合 Java 版玩家和第一次当服主的人。

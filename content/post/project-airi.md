@@ -2,11 +2,11 @@
 title: 'Project AIRI 的开发者视角'
 slug: project-airi
 date: 2026-01-10T00:54:00+08:00
-lastmod: 2026-12-21T00:00:00+09:00
+lastmod: 2026-12-22
 draft: false
 description: 从多模态、记忆、本地推理和游戏代理几个模块，整理关注 Project AIRI 的理由。
 categories: ['技术实现']
-tags: ['AI']
+tags: ['AI', '自托管']
 ---
 
 Project AIRI 值得关注的地方，不是又一个只会文字聊天的界面，而是它尝试把语音、视觉、角色表现、记忆、推理和游戏交互放进同一套工程结构里。
