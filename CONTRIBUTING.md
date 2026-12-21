@@ -79,7 +79,7 @@ update
 fix bug
 
 # 好：一眼看出影响范围
-feat: 新增文章《Reimu 主题上手记录》
+feat: 新增文章《Stack 主题上手记录》
 fix: 修正归档页在无文章时报错的问题
 ci: 缓存 Hugo resources 目录，构建耗时从 60s 降至 25s
 ```
@@ -93,7 +93,7 @@ ci: 缓存 Hugo resources 目录，构建耗时从 60s 降至 25s
 - [ ] 文章 front matter 的 `categories` 和 `tags` 已填
 - [ ] 提交信息符合上面的规范
 
-推送后到 [Actions](https://github.com/lushanjun1127/blog/actions) 确认流水线通过。
+推送后到 [Actions](https://github.com/rikusankun/rikusankun.github.io/actions) 确认流水线通过。
 若失败，优先看 **Quality gate** 环节的日志。
 
 ## 四、内容与配置的边界
@@ -103,7 +103,7 @@ ci: 缓存 Hugo resources 目录，构建耗时从 60s 降至 25s
 | 改动对象 | 可否直接改 | 说明 |
 | --- | --- | --- |
 | `content/` 下的 Markdown | ✅ 直接改 | 这是你的内容 |
-| `config/_default/params.yml` | ✅ 直接改 | 主题参数，站点级配置 |
+| `config/_default/params.toml` | ✅ 直接改 | Stack 主题参数，站点级配置 |
 | `data/` 下的 yml | ✅ 直接改 | 友链、封面、CDN |
 | `hugo.toml` | ✅ 直接改 | 站点主配置 |
 | `themes/` 下的文件 | ❌ **禁止直接改** | 是 submodule，改了会在升级时丢失 |
@@ -114,7 +114,7 @@ ci: 缓存 Hugo resources 目录，构建耗时从 60s 降至 25s
 ```text
 # 例如要覆盖主题的 layouts/partials/head.html
 layouts/partials/head.html        # 项目根，优先级高
-themes/reimu/layouts/partials/head.html   # 主题内，被覆盖
+themes/stack/layouts/partials/footer/footer.html   # 主题内，被覆盖
 ```
 
 这样主题升级时你的定制不会丢。

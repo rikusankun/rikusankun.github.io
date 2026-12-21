@@ -5,7 +5,7 @@ date: 2026-01-02T02:42:00+08:00
 lastmod: 2026-01-02T02:42:00+08:00
 draft: false
 description: 资源分享文章模板
-categories: ['模版']
+categories: ['模板']
 tags: ['模板']
 ---
 

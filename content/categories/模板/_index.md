@@ -1,4 +1,4 @@
 ---
-title: 模版
+title: 模板
 slug: templates
 ---

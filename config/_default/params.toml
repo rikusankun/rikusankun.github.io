@@ -19,7 +19,7 @@ SortBy         = "default"
   compact = false
   emoji   = "🍃"
   subtitle = "总有一天我会再见到你 · 创造永不落幕"
-  avatar  = "/images/avatar.png"
+  avatar  = "/images/avatar.jpg"
 
 [article]
   headingAnchor = true
@@ -48,23 +48,7 @@ SortBy         = "default"
   default = "auto"
 
 [comments]
-  enabled  = false
-  provider = "giscus"
-
-  [comments.giscus]
-    repo             = "rikusankun/blog"
-    repoID           = ""
-    category         = "Announcements"
-    categoryID       = ""
-    mapping          = "pathname"
-    lightTheme       = "light"
-    darkTheme        = "dark_dimmed"
-    reactionsEnabled = 1
-    emitMetadata     = 0
-    inputPosition    = "top"
-    lang             = "zh-CN"
-    strict           = 0
-    loading          = "lazy"
+  enabled = false
 
 [cookies]
   enabled = false
