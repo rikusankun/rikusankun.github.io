@@ -1,6 +1,11 @@
 // 陆间山舍 · Vivia / Fuwari 风格微调（基于 Stack，不换引擎）
 
 :root {
+  --sys-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Droid Sans", "Helvetica Neue", sans-serif;
+  --base-font-family: "Noto Sans SC Variable", var(--sys-font-family);
+  --article-font-family: var(--base-font-family);
+
   --body-background: #eef2f8;
   --accent-color: #3f8cff;
   --accent-color-darker: #2f74e0;
