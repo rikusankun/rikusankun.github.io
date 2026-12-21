@@ -1,119 +1,125 @@
 # 陆间山舍
 
 [![Deploy Hugo site to Pages](https://github.com/rikusankun/rikusankun.github.io/actions/workflows/hugo.yml/badge.svg?branch=main)](https://github.com/rikusankun/rikusankun.github.io/actions/workflows/hugo.yml)
+[![Hugo](https://img.shields.io/badge/Hugo-0.168.0%20Extended-ff4088?logo=hugo&logoColor=white)](https://gohugo.io/)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/Content-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE-CONTENT.md)
+[![Last commit](https://img.shields.io/github/last-commit/rikusankun/rikusankun.github.io?label=last%20commit)](https://github.com/rikusankun/rikusankun.github.io/commits/main)
 
-Lu Shanjun's Blog
+[中文](README_ZH.md) | English
 
-[English](README.md) | [中文](README_ZH.md)
+**Lujian Shanshe** is the personal blog of **Riku Sankun (陆山君)**, built with Hugo and the Stack theme, and deployed automatically to GitHub Pages.
 
-陆间山舍 is the personal blog of 陆山君 (Riku Sankun). Built with [Hugo](https://gohugo.io/) and the [Stack](https://github.com/CaiJimmy/hugo-theme-stack) theme, automatically linted, built and deployed to GitHub Pages via GitHub Actions.
-
-- Live site: <https://rikusankun.github.io/>
+- Website: <https://rikusankun.github.io/>
 - Repository: <https://github.com/rikusankun/rikusankun.github.io>
-- Site title: 陆间山舍 (Lu Jian Shan She, literally "a mountain lodge in the Lu hills")
-- Tagline: 总有一天我会再见到你 · 创造永不落幕
+- Author: [@rikusankun](https://github.com/rikusankun)
 
 ![Screenshot of the Lujian Shanshe homepage](docs/images/home-screenshot.jpg)
 
-## Requirements
+## Highlights
 
-| Dependency | Version | Notes |
-| --- | --- | --- |
-| Hugo | 0.168.0 **extended** | The theme uses SCSS; the standard edition cannot build it |
-| Git | Any recent version | The theme is a git submodule; clone with submodules |
+- Chinese writing with stable English URL slugs.
+- Posts about Windows troubleshooting, self-hosted tools, games, travel and life notes.
+- Responsive Stack theme with custom homepage, categories, footer and taxonomy pages.
+- SEO basics: metadata, Open Graph images, JSON-LD, robots.txt and sitemap.
+- Markdown linting, Hugo build verification and GitHub Pages deployment through GitHub Actions.
+- Original content licensed under [CC BY-NC-SA 4.0](LICENSE-CONTENT.md).
 
-Check whether Hugo is the extended edition:
+## Quick Start
 
-```bash
-hugo version
-# Expected to contain +extended, e.g. hugo v0.168.0-...+extended windows/amd64
-```
-
-## Getting Started
+Clone the repository together with its theme submodule:
 
 ```bash
-# Clone with theme submodules
 git clone --recurse-submodules https://github.com/rikusankun/rikusankun.github.io.git
 cd rikusankun.github.io
-
-# Local preview at http://localhost:1313/
-hugo server --bind 127.0.0.1 --port 1313
 ```
 
-If you already cloned without submodules:
+If the repository was cloned without submodules:
 
 ```bash
 git submodule update --init --recursive
 ```
 
-## Project Structure
+Start the local preview at <http://127.0.0.1:1313/>:
 
-```text
-.
-├── .github/workflows/hugo.yml   # CI: quality gate → build → deploy
-├── .markdownlint.json           # Markdown lint rules
-├── archetypes/                  # New post templates
-├── config/_default/
-│   ├── menu.toml                # Navigation menu
-│   └── params.toml              # Theme parameters
-├── content/
-│   ├── page/                    # Standalone pages (About, etc.)
-│   └── post/                    # Blog posts
-├── docs/                        # Writing, config and ops guides
-├── static/fonts/monogram/       # Site fonts
-├── themes/                      # Theme (git submodule, do not edit)
-├── hugo.toml                    # Main site config
-├── CONTRIBUTING.md              # Commit conventions and workflow
-└── README.md
+```bash
+hugo server --bind 127.0.0.1 --port 1313
 ```
 
-## Writing
+Hugo **extended** is required because the theme uses SCSS. Check the version with:
+
+```bash
+hugo version
+```
+
+The output should contain `+extended`.
+
+## Write a Post
 
 ```bash
 hugo new post/my-article.md
 ```
 
-Generates a draft with front matter under `content/post/`. Set `draft` to `false` after writing, preview locally, then commit.
+New posts are created under `content/post/` as drafts. Set `draft: false`, preview the result, then commit and push.
 
-See [docs/内容写作规范.md](docs/内容写作规范.md) for writing conventions.
+Useful conventions:
+
+- `slug`: lowercase English words separated by hyphens.
+- `categories`: one main category, such as `技术实现`, `资源分享`, `随笔`, `游戏攻略` or `模板`.
+- `tags`: use existing topic names when possible.
+- Internal links: `/p/<slug>/`.
+- Do not add an in-body `#` title; the title comes from front matter.
+
+See [docs/内容写作规范.md](docs/内容写作规范.md) for the full writing guide.
+
+## Project Structure
+
+```text
+.
+├── .github/workflows/hugo.yml   # Lint, build and deploy workflow
+├── archetypes/                  # Content templates
+├── assets/scss/                 # Custom styles
+├── config/_default/             # Hugo, menu and theme configuration
+├── content/
+│   ├── page/                    # About, archives and search pages
+│   └── post/                    # Blog posts
+├── docs/                        # Writing, configuration and operations docs
+├── layouts/                     # Theme overrides and custom templates
+├── static/                      # Images, fonts and other static files
+├── themes/stack/                # Stack theme as a Git submodule
+├── hugo.toml                    # Main Hugo configuration
+└── README.md
+```
 
 ## Deployment
 
-**Push to publish.** Every push to `main` triggers CI:
+Pushing to `main` starts the GitHub Actions workflow:
 
-1. `quality`: markdownlint (`content/**/*.md`, `README.md`, `CONTRIBUTING.md`) + Hugo build check; failures block the pipeline
-2. `build`: builds the site with `hugo --minify`
-3. `deploy`: publishes to GitHub Pages (only on pushes to `main`)
+1. Check out the repository and theme submodule.
+2. Run Markdown lint.
+3. Install Hugo Extended and Dart Sass.
+4. Build the minified production site.
+5. Upload the Pages artifact and deploy it.
 
-```bash
-git add .
-git commit -m "feat: 新增文章《xxx》"
-git push origin main
-```
-
-Deployment status: [Actions](https://github.com/rikusankun/rikusankun.github.io/actions).
+Deployment status is available on the [Actions page](https://github.com/rikusankun/rikusankun.github.io/actions).
 
 ## Documentation
 
 | Document | Contents |
 | --- | --- |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Git commit conventions, branching, collaboration |
-| [docs/内容写作规范.md](docs/内容写作规范.md) | Markdown conventions, front matter fields |
-| [docs/配置手册.md](docs/配置手册.md) | Site config, theme parameters, customization |
-| [docs/运维手册.md](docs/运维手册.md) | CI/CD, troubleshooting, theme upgrades |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Commit and collaboration conventions |
+| [docs/内容写作规范.md](docs/内容写作规范.md) | Markdown and front matter rules |
+| [docs/配置手册.md](docs/配置手册.md) | Site and theme configuration |
+| [docs/运维手册.md](docs/运维手册.md) | CI/CD, troubleshooting and upgrades |
 
-## FAQ
+## Common Issues
 
-**Deployment blocked by markdownlint?** Fix the formatting according to `.markdownlint.json`.
-
-**Build fails with `TOCSS: failed to transform`?** Hugo is the standard edition; install the extended edition.
-
-**Styles missing or layout broken?** Submodules were not fetched; run `git submodule update --init --recursive`.
-
-**Site not updated after pushing?** Check whether Actions failed; the quality gate blocks deployment on failure.
+- **`TOCSS: failed to transform`**: install Hugo Extended instead of the standard build.
+- **Missing theme or broken styles**: run `git submodule update --init --recursive`.
+- **Push did not update the site**: check the latest Actions run for lint or build errors.
+- **Local page looks stale**: restart `hugo server` or build into a fresh output directory.
 
 ## License
 
-Original blog posts, images and copy are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unless otherwise noted. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+Original articles, images and site copy are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unless otherwise noted. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
 
-The Stack theme and theme-derived template/style overrides follow the upstream [GPL-3.0](https://github.com/CaiJimmy/hugo-theme-stack/blob/master/LICENSE). Third-party fonts, scripts and referenced materials retain their original licenses.
+The Stack theme and theme-derived template/style changes follow the upstream [GPL-3.0](https://github.com/CaiJimmy/hugo-theme-stack/blob/master/LICENSE). Third-party fonts, scripts and materials retain their original licenses.
