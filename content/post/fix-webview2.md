@@ -1,11 +1,14 @@
 ---
 title: '微软 Edge WebView2 问题处理一条龙脚本'
+slug: fix-webview2
+aliases:
+  - "/p/微软-edge-webview2-问题处理一条龙脚本/"
 date: 2025-09-14T02:14:00+08:00
 lastmod: 2025-09-14T02:14:00+08:00
 draft: false
 description: 当 Teams 等应用提示缺少或损坏 Microsoft Edge WebView2 Runtime 时，用这份 PowerShell 脚本一条龙完成停止服务、卸载、清理残留、修复系统文件与重装。
 categories: ['技术实现']
-tags: ['Windows', 'WebView2', 'PowerShell', '脚本']
+tags: ['Windows', 'PowerShell']
 ---
 
 部分应用（如 Microsoft Teams）依赖 Microsoft Edge WebView2 Runtime，一旦组件缺失或损坏就会打不开。这份脚本把处理流程串成了一条龙：停止相关服务 → 卸载旧运行时 → 清理残留文件与注册表 → SFC / DISM 修复系统文件 → 下载安装最新版运行时。

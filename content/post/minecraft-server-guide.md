@@ -1,11 +1,14 @@
 ---
 title: '🧱 2026 年手把手教你从零搭建 Minecraft 服务器（新手友好版）'
+slug: minecraft-server-guide
+aliases:
+  - "/p/2026-年手把手教你从零搭建-minecraft-服务器新手友好版/"
 date: 2026-01-01T09:57:00+08:00
 lastmod: 2026-01-09T00:00:00+08:00
 draft: false
 description: '从环境准备、服务端选择、公网联机到性能调优，一步到位搭建属于自己的 Minecraft 服务器。'
 categories: ['技术实现']
-tags: ['Java', 'Paper', '开服教程', '我的世界', '游戏服务器']
+tags: ['游戏', '我的世界']
 ---
 
 ## 自己动手，丰衣足食——2026 年最新《我的世界》自建服完全指南

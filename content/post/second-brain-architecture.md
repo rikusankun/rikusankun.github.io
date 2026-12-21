@@ -1,11 +1,14 @@
 ---
 title: '第二大脑架构'
+slug: second-brain-architecture
+aliases:
+  - "/p/第二大脑架构/"
 date: 2025-09-07T09:43:39+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false
 description: 用树状结构整理首页导航、书架、电影、话术与图片素材的第二大脑目录草图。
 categories: ['模版']
-tags: ['第二大脑', '知识管理', '目录结构', '模板']
+tags: ['知识管理', '模板']
 ---
 
 ```text

@@ -1,11 +1,14 @@
 ---
 title: '为什么贝索斯“20年没交一分钱税”？'
+slug: bezos-zero-tax-explained
+aliases:
+  - "/p/为什么贝索斯20年没交一分钱税/"
 date: 2026-12-20T10:00:00+08:00
 lastmod: 2026-12-20T10:00:00+08:00
 draft: false
 description: 贝索斯 20 年几乎不交税的背后：Buy → Borrow → Die 的财富循环、象征性工资与跨国利润调度，以及普通人与顶级富豪的税基差异。
 categories: ['随笔']
-tags: ['财富思维', '税务', '贝索斯', '资本']
+tags: ['税务']
 ---
 
 > “他们不是靠收入生活，而是靠资产呼吸。”

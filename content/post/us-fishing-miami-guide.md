@@ -1,11 +1,14 @@
 ---
 title: '美国钓鱼'
+slug: us-fishing-miami-guide
+aliases:
+  - "/p/美国钓鱼/"
 date: 2025-10-08T00:00:00+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false
 description: 迈阿密淡水与海水路亚攻略：目标鱼种、活性时段、钓点选择、饵料钓法与本地注意事项。
 categories: ['资源分享']
-tags: ['钓鱼', '迈阿密', '佛罗里达', '路亚']
+tags: ['钓鱼', '美国']
 ---
 
 ## 🐟 淡水鱼

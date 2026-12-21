@@ -1,11 +1,14 @@
 ---
 title: '美国习俗'
+slug: us-delaware-culture
+aliases:
+  - "/p/美国习俗/"
 date: 2025-09-17T00:02:04+08:00
 lastmod: 2025-12-11T16:07:25+08:00
 draft: false
 description: 特拉华州（Delaware）的生活风格关键词：节奏、人际、饮食、交通、节日与费用。
 categories: ['随笔']
-tags: ['美国', '特拉华', '文化', '生活']
+tags: ['美国']
 ---
 
 ✅ 总结：特拉华人的生活风格关键词

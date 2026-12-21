@@ -1,11 +1,14 @@
 ---
 title: '鱼类称呼'
+slug: us-fishing-fish-names
+aliases:
+  - "/p/鱼类称呼/"
 date: 2025-11-29T08:08:00+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false
 description: 美国钓鱼圈常见淡水鱼和海水鱼的中英文名与俚语称呼对照表。
 categories: ['资源分享']
-tags: ['钓鱼', '英语', '美国', '俚语']
+tags: ['钓鱼', '美国']
 ---
 
 ## 淡水鱼类 (Freshwater)

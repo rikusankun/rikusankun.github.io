@@ -1,11 +1,14 @@
 ---
 title: 'Project AIRI：打造属于你的赛博生命 🤖💖'
+slug: project-airi
+aliases:
+  - "/p/project-airi打造属于你的赛博生命/"
 date: 2026-01-10T00:54:00+08:00
 lastmod: 2026-01-10T00:54:00+08:00
 draft: false
 description: 从开发者视角看 Project AIRI：多模态、记忆、RAG、本地推理与游戏代理。
 categories: ['技术实现']
-tags: ['AI', '数字分身', 'Project AIRI']
+tags: ['AI']
 ---
 
 我一开始关注 AIRI，是因为我对“聊天机器人”这条路已经有点腻了：只会对话，不会看，不会听，更别提进游戏里一起动起来。AIRI 的思路更像是把一个数字伴侣拆成可插拔的器官：耳朵、嘴巴、眼睛、大脑，再加一套能跑在 Web / 桌面 / 移动端的壳。

@@ -1,11 +1,14 @@
 ---
 title: 'Monogram 像素字体'
+slug: monogram-pixel-font
+aliases:
+  - "/p/monogram-像素字体/"
 date: 2025-09-26T01:48:00+08:00
 lastmod: 2025-09-26T01:48:00+08:00
 draft: false
 description: Monogram 是一款免费且采用 CC0 协议的等宽像素字体，提供基础版、扩展版与斜体三个 TTF 字体文件。
 categories: ['资源分享']
-tags: ['字体', '像素字体', 'Monogram', '资源']
+tags: ['字体', '资源']
 ---
 
 Monogram 是一款免费且采用知识共享零许可协议（CC0）的像素字体，等宽、紧凑，在小尺寸和大尺寸下都保持清晰，适合用在 IDE、终端、游戏引擎或幻想主机里。

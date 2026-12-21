@@ -1,11 +1,14 @@
 ---
 title: '🛠️ 一键修复 OneDrive 同步异常：Windows 10 批处理脚本'
+slug: fix-onedrive-sync
+aliases:
+  - "/p/️-一键修复-onedrive-同步异常windows-10-批处理脚本/"
 date: 2026-04-02T23:06:00+08:00
 lastmod: 2026-04-02T23:06:00+08:00
 draft: false
 description: 用批处理脚本重置 OneDrive 同步状态，附适用场景和注意事项。
 categories: ['技术实现']
-tags: ['OneDrive', 'Windows', '批处理']
+tags: ['Windows', '批处理']
 ---
 
 我先说结论：`/reset` 这招确实能救很多 OneDrive 的同步故障，但我不会把它写成“5 秒修好”。更准确一点，应该是“5 秒触发重置，后面还要等它重新拉起并完整重同步”。我确认过，重置不会删掉文件或数据，但会断开现有同步连接，随后执行一次完整同步，所以文件多的时候，恢复速度未必快。

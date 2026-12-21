@@ -1,11 +1,14 @@
 ---
 title: '开启卓越性能'
+slug: windows-ultimate-performance
+aliases:
+  - "/p/开启卓越性能/"
 date: 2025-07-23T01:26:02+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false
 description: 用 powercfg 命令开启并切换到 Windows 的「卓越性能」电源计划。
 categories: ['技术实现']
-tags: ['Windows', '电源计划', '性能优化']
+tags: ['Windows', '性能优化']
 ---
 
 ```bat
