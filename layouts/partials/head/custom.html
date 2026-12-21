@@ -6,3 +6,31 @@
 <meta name="twitter:image" content='{{ "images/og-image.png" | absURL }}'>
 {{- end -}}
 <link rel="apple-touch-icon" href='{{ "images/apple-touch-icon.png" | absURL }}'>
+<meta name="author" content="陆山君 Riku Sankun">
+<link rel="me" href="https://github.com/rikusankun">
+{{- if .IsHome -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://rikusankun.github.io/#website",
+      "url": "https://rikusankun.github.io/",
+      "name": "陆间山舍",
+      "description": {{ .Site.Params.description | jsonify }},
+      "inLanguage": "zh-CN",
+      "author": { "@id": "https://rikusankun.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rikusankun.github.io/#person",
+      "name": "陆山君",
+      "alternateName": ["Riku Sankun", "rikusankun"],
+      "url": "https://rikusankun.github.io/about/",
+      "sameAs": ["https://github.com/rikusankun"]
+    }
+  ]
+}
+</script>
+{{- end -}}
