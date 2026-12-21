@@ -1,5 +1,7 @@
 # 陆间山舍
 
+[![Deploy Hugo site to Pages](https://github.com/rikusankun/rikusankun.github.io/actions/workflows/hugo.yml/badge.svg?branch=main)](https://github.com/rikusankun/rikusankun.github.io/actions/workflows/hugo.yml)
+
 [中文](README_ZH.md) | [English](README.md)
 
 陆间山舍是陆山君（Riku Sankun）的个人博客，基于 [Hugo](https://gohugo.io/) + [Stack](https://github.com/CaiJimmy/hugo-theme-stack) 主题的静态博客，由 GitHub Actions 自动完成质量检查、构建并发布到 GitHub Pages。
@@ -8,6 +10,8 @@
 - 仓库地址：<https://github.com/rikusankun/rikusankun.github.io>
 - 站名：陆间山舍
 - 副标题：总有一天我会再见到你 · 创造永不落幕
+
+![陆间山舍首页截图](docs/images/home-screenshot.jpg)
 
 ## 环境要求
 
@@ -108,4 +112,6 @@ git push origin main
 
 ## 许可
 
-内容版权归作者所有；站点配置与脚本可自由参考。
+原创文章、图片与站点文案（另有声明的第三方素材除外）采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可，详见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)。
+
+Stack 主题及基于主题修改的模板、样式遵循上游 [GPL-3.0](https://github.com/CaiJimmy/hugo-theme-stack/blob/master/LICENSE) 许可；第三方字体、脚本与引用资料遵循各自原始许可。

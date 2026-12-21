@@ -1,5 +1,7 @@
 # 陆间山舍
 
+[![Deploy Hugo site to Pages](https://github.com/rikusankun/rikusankun.github.io/actions/workflows/hugo.yml/badge.svg?branch=main)](https://github.com/rikusankun/rikusankun.github.io/actions/workflows/hugo.yml)
+
 Lu Shanjun's Blog
 
 [English](README.md) | [中文](README_ZH.md)
@@ -10,6 +12,8 @@ Lu Shanjun's Blog
 - Repository: <https://github.com/rikusankun/rikusankun.github.io>
 - Site title: 陆间山舍 (Lu Jian Shan She, literally "a mountain lodge in the Lu hills")
 - Tagline: 总有一天我会再见到你 · 创造永不落幕
+
+![Screenshot of the Lujian Shanshe homepage](docs/images/home-screenshot.jpg)
 
 ## Requirements
 
@@ -110,4 +114,6 @@ Deployment status: [Actions](https://github.com/rikusankun/rikusankun.github.io/
 
 ## License
 
-Content copyright belongs to the author; site configuration and scripts may be referenced freely.
+Original blog posts, images and copy are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unless otherwise noted. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+
+The Stack theme and theme-derived template/style overrides follow the upstream [GPL-3.0](https://github.com/CaiJimmy/hugo-theme-stack/blob/master/LICENSE). Third-party fonts, scripts and referenced materials retain their original licenses.
