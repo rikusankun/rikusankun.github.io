@@ -1,8 +1,6 @@
 ---
 title: '🛠️ 一键修复 OneDrive 同步异常：Windows 10 批处理脚本'
 slug: fix-onedrive-sync
-aliases:
-  - "/p/️-一键修复-onedrive-同步异常windows-10-批处理脚本/"
 date: 2026-04-02T23:06:00+08:00
 lastmod: 2026-04-02T23:06:00+08:00
 draft: false

@@ -1,8 +1,6 @@
 ---
 title: 'Project AIRI：打造属于你的赛博生命 🤖💖'
 slug: project-airi
-aliases:
-  - "/p/project-airi打造属于你的赛博生命/"
 date: 2026-01-10T00:54:00+08:00
 lastmod: 2026-01-10T00:54:00+08:00
 draft: false

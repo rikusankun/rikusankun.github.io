@@ -1,8 +1,6 @@
 ---
 title: 'IDM注册机'
 slug: idm-activation-script
-aliases:
-  - "/p/idm注册机/"
 date: 2025-07-23T05:49:20+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false

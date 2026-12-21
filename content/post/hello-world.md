@@ -1,8 +1,6 @@
 ---
 title: 你好，我是陆山君！
 slug: hello-world
-aliases:
-  - "/p/你好我是陆山君/"
 date: 2025-12-07T18:50:00+08:00
 lastmod: 2025-12-07T18:50:00+08:00
 draft: false

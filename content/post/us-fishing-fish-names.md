@@ -1,8 +1,6 @@
 ---
 title: '鱼类称呼'
 slug: us-fishing-fish-names
-aliases:
-  - "/p/鱼类称呼/"
 date: 2025-11-29T08:08:00+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false

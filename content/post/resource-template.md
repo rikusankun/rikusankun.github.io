@@ -1,8 +1,6 @@
 ---
 title: 模板
 slug: resource-template
-aliases:
-  - "/p/模板/"
 date: 2026-01-02T02:42:00+08:00
 lastmod: 2026-01-02T02:42:00+08:00
 draft: false

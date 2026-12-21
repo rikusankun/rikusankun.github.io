@@ -1,8 +1,6 @@
 ---
 title: '2026年学生专属资源全集：开发、办公、设计与生活优惠深度指南'
 slug: student-email-resources
-aliases:
-  - "/p/2026年学生专属资源全集开发办公设计与生活优惠深度指南/"
 date: 2026-04-03T05:19:00+08:00
 lastmod: 2026-04-03T05:19:00+08:00
 draft: false

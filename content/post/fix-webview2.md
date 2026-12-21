@@ -1,8 +1,6 @@
 ---
 title: '微软 Edge WebView2 问题处理一条龙脚本'
 slug: fix-webview2
-aliases:
-  - "/p/微软-edge-webview2-问题处理一条龙脚本/"
 date: 2025-09-14T02:14:00+08:00
 lastmod: 2025-09-14T02:14:00+08:00
 draft: false

@@ -1,8 +1,6 @@
 ---
 title: '美国习俗'
 slug: us-delaware-culture
-aliases:
-  - "/p/美国习俗/"
 date: 2025-09-17T00:02:04+08:00
 lastmod: 2025-12-11T16:07:25+08:00
 draft: false

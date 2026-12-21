@@ -1,8 +1,6 @@
 ---
 title: '60个免费的黑科技网站'
 slug: 60-free-useful-websites
-aliases:
-  - "/p/60个免费的黑科技网站/"
 date: 2026-01-03T10:00:00+08:00
 lastmod: 2026-01-03T10:00:00+08:00
 draft: false

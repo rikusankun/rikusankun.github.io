@@ -1,8 +1,6 @@
 ---
 title: '为什么贝索斯“20年没交一分钱税”？'
 slug: bezos-zero-tax-explained
-aliases:
-  - "/p/为什么贝索斯20年没交一分钱税/"
 date: 2026-12-20T10:00:00+08:00
 lastmod: 2026-12-20T10:00:00+08:00
 draft: false

@@ -1,8 +1,6 @@
 ---
 title: '🧱 2026 年手把手教你从零搭建 Minecraft 服务器（新手友好版）'
 slug: minecraft-server-guide
-aliases:
-  - "/p/2026-年手把手教你从零搭建-minecraft-服务器新手友好版/"
 date: 2026-01-01T09:57:00+08:00
 lastmod: 2026-01-09T00:00:00+08:00
 draft: false

@@ -1,8 +1,6 @@
 ---
 title: 'Monogram 像素字体'
 slug: monogram-pixel-font
-aliases:
-  - "/p/monogram-像素字体/"
 date: 2025-09-26T01:48:00+08:00
 lastmod: 2025-09-26T01:48:00+08:00
 draft: false

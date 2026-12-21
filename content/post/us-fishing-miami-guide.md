@@ -1,8 +1,6 @@
 ---
 title: '美国钓鱼'
 slug: us-fishing-miami-guide
-aliases:
-  - "/p/美国钓鱼/"
 date: 2025-10-08T00:00:00+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false

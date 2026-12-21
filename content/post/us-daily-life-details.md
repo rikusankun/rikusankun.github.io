@@ -1,8 +1,6 @@
 ---
 title: '美国细节'
 slug: us-daily-life
-aliases:
-  - "/p/美国细节/"
 date: 2025-09-17T00:00:01+08:00
 lastmod: 2025-12-11T16:07:28+08:00
 draft: false

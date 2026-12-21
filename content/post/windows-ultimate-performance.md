@@ -1,8 +1,6 @@
 ---
 title: '开启卓越性能'
 slug: windows-ultimate-performance
-aliases:
-  - "/p/开启卓越性能/"
 date: 2025-07-23T01:26:02+08:00
 lastmod: 2025-12-08T17:55:00+08:00
 draft: false

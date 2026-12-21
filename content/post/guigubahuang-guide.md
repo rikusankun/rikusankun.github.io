@@ -1,8 +1,6 @@
 ---
 title: '《鬼谷八荒》新手入坑指南：从界面到开局，一篇讲清楚！'
 slug: guigubahuang-guide
-aliases:
-  - "/p/鬼谷八荒新手入坑指南从界面到开局一篇讲清楚/"
 date: 2026-01-10T00:54:00+08:00
 lastmod: 2026-01-10T00:54:00+08:00
 draft: false
