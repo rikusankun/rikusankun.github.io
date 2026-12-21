@@ -1,100 +1,96 @@
 ---
-title: '60个免费的黑科技网站'
+title: '常用免费学习与效率网站整理'
 slug: 60-free-useful-websites
 date: 2026-01-03T10:00:00+08:00
-lastmod: 2026-01-03T10:00:00+08:00
+lastmod: 2026-12-21T00:00:00+09:00
 draft: false
-description: 10 大类共 53 个免费实用网站：学习、办公、数据查询、文献、在线工具、音视频、图片编辑、软件下载与资源导航。
+description: 按学习、数据、办公、文献、在线工具、音视频、图片和软件下载分类整理的常用网站。
 categories: ['资源分享']
 tags: ['资源']
 ---
 
-原文号称「60 个」，实际收录 53 条。我整理时去掉了已失效的链接和带跟踪参数的知乎跳转，按用途重新分了类，建议先收藏慢慢看。
+这份清单从早期的网站收藏整理而来，去掉了失效跳转、跟踪参数和不适合继续推荐的下载站，按用途重新分类。部分网站可能调整免费额度、访问方式或域名，使用时以实际页面为准。
 
-## 一、名校学习类
+## 名校课程
 
-1. [学堂在线](https://www.xuetangx.com/) —— 全球名校高质量课程免费学习
-2. [中国大学 MOOC](https://www.icourse163.org/) —— 用这个网站学习，让你身处清华北大之中
-3. [国家高等教育智慧教育平台](https://www.chinaooc.com.cn/) —— 高等教育自学平台，涉及大学的所有专业
-4. [华文慕课](https://www.chinesemooc.org/) —— 平台收录了 200+ 北大的优质课程
-5. [大学资源网](https://www.dxzy163.com/) —— 一个功能强大的免费在线学习网站
-6. [终身教育平台](https://le.ouchn.cn/home) —— 国家开放大学的学习平台
+1. [学堂在线](https://www.xuetangx.com/)：清华等高校相关课程平台。
+2. [中国大学 MOOC](https://www.icourse163.org/)：国内高校慕课和职业课程。
+3. [国家高等教育智慧教育平台](https://www.chinaooc.com.cn/)：高等教育课程资源入口。
+4. [华文慕课](https://www.chinesemooc.org/)：中文慕课平台。
+5. [大学资源网](https://www.dxzy163.com/)：课程和学习资料导航。
+6. [国家开放大学终身教育平台](https://le.ouchn.cn/home)：终身学习课程入口。
 
-## 二、职场技能学习类
+## 技能学习
 
-1. [慕课网](https://www.imooc.com/) —— “程序员的梦工厂”，整合 IT 类技能课程
-2. [oeasy（网易云课堂）](https://study.163.com/instructor/878126.htm) —— IT 技能类的免费教学网站
-3. [小鹅通医学课堂](https://appaiysljba5200.pc.xiaoe-tech.com/) —— 以视频的方式分享各种医学知识
-4. [百职帮](https://np.baicizhan.com/) —— Python、Excel 和数据分析职业技能学习平台
-5. [一席](https://www.yixi.tv/mini/) —— 一个学习演讲、提升语言表达的平台
+1. [慕课网](https://www.imooc.com/)：编程、前端、后端和运维类课程。
+2. [oeasy 教程](https://study.163.com/instructor/878126.htm)：Office、设计和多媒体相关免费教程。
+3. [百职帮](https://np.baicizhan.com/)：Python、Excel 和数据分析课程。
+4. [一席](https://www.yixi.tv/mini/)：演讲和经验分享内容。
 
-## 三、数据查询类
+## 数据查询
 
-1. [国家统计局](https://data.stats.gov.cn/) —— 统计我国经济民生等方面的数据，很权威很全面
-2. [中科院自然科学史研究所](http://www.ihns.ac.cn/) —— 收集了 44 个行业所有统计和调查数据
-3. [搜数网](http://soshoo.com/index.do) —— 提供各类新媒体平台的榜单数据
-4. [镝数聚](https://www.dydata.io/) —— 提供 100+ 行业的权威数据源
-5. [199IT](https://www.199it.com/) —— 权威的互联网数据平台
-6. [CEIC](https://www.ceicdata.com.cn/zh-hans) —— 查找国家和地区的进出口、GDP、CPI 等数据
+1. [国家统计局](https://data.stats.gov.cn/)：人口、经济、行业和年度统计数据。
+2. [中国科学院自然科学史研究所](http://www.ihns.ac.cn/)：科技史和相关研究资料。
+3. [搜数网](http://soshoo.com/index.do)：统计数据和行业资料检索。
+4. [镝数聚](https://www.dydata.io/)：数据查询、可视化和报告素材。
+5. [199IT](https://www.199it.com/)：互联网、科技和消费行业报告整理。
+6. [CEIC](https://www.ceicdata.com.cn/zh-hans)：宏观经济、行业和区域数据。
 
-## 四、办公工具类
+## 办公与模板
 
-1. [iLovePDF](https://old.ilovepdf.com/zh_cn) —— PDF 在线处理工具，无需注册，直接使用
-2. [第一PPT](https://www.1ppt.com/) —— 全网最全的免费 PPT 模板，好看又实用
-3. [AllToAll](https://www.alltoall.net/) —— 一款支持 200 多种格式的在线转换工具
-4. [纬来 PDF 转换器](https://www.pdfpai.com/) —— 综合 PDF 编辑转换导航网站
-5. [PPTSupermarket](https://www.pptsupermarket.com/) —— 完全免费的 PPT 模板下载网站
-6. [GitMind](https://gitmind.cn/) —— 完全免费的在线思维导图制作网站
+1. [iLovePDF](https://www.ilovepdf.com/zh-cn)：PDF 合并、拆分、压缩和格式转换。
+2. [第一 PPT](https://www.1ppt.com/)：PPT 模板和素材站。
+3. [AllToAll](https://www.alltoall.net/)：常见文件格式转换。
+4. [PDF 派](https://www.pdfpai.com/)：PDF 转换、合并和编辑工具导航。
+5. [PPTSupermarket](https://www.pptsupermarket.com/)：PPT 模板下载。
+6. [GitMind](https://gitmind.cn/)：在线思维导图和流程图工具。
 
-## 五、资料文献搜索类
+## 法律、文献与写作资料
 
-1. [北大法宝](https://www.pkulaw.com/) —— 检索海量法律法规、判例案例的法律数据库
-2. [OALib](https://www.oalib.com/) —— 非常好用的免费论文搜索工具
-3. [虫部落快搜](http://search.chongbuluo.com/) —— 其中的“学术搜索”写论文时很好用
-4. [素材巷](http://www.sucaixiang.com/) —— 写作素材、广告文案、机关公文等宝藏资源
+1. [北大法宝](https://www.pkulaw.com/)：法律法规、案例和期刊检索。
+2. [OALib](https://www.oalib.com/)：开放获取论文检索。
+3. [虫部落快搜](http://search.chongbuluo.com/)：学术、图片、资源等搜索入口聚合。
+4. [素材巷](http://www.sucaixiang.com/)：文案、公文和写作素材整理。
 
-## 六、在线处理工具类
+## 在线工具
 
-1. [记灵在线工具](https://remeins.com/) —— 图片、音视频、文件在线处理工具
-2. [ToolFK](https://www.toolfk.com/) —— 超实用的在线程序员工具箱
-3. [奶牛快传](https://cowtransfer.com/) —— 免费大文件传输工具，上传下载不限速
-4. [即时工具](https://www.67tool.com/) —— 简而全的在线工具网站
-5. [爱达杂货铺](https://www.bidianer.com/site/89670) —— 资源 + 实用工具汇总百宝箱
-6. [Aconvert](https://www.aconvert.com/) —— 多功能文件格式转换工具箱
+1. [记灵在线工具](https://remeins.com/)：图片、音视频和文件处理工具。
+2. [ToolFK](https://www.toolfk.com/)：开发和日常在线工具箱。
+3. [奶牛快传](https://cowtransfer.com/)：临时大文件传输。
+4. [即时工具](https://www.67tool.com/)：格式转换、文本处理和设计小工具。
+5. [爱达杂货铺](https://www.bidianer.com/site/89670)：工具和资源导航。
+6. [Aconvert](https://www.aconvert.com/cn/)：文档、图片、音视频和压缩包转换。
 
-## 七、音乐视频类
+## 音频与视频
 
-1. [乐趣](http://ccyykk.firadio.net/) —— 输入歌名或者音乐地址，可以免费下载音乐
-2. [Tunefind](https://www.tunefind.com/) —— 查找影视剧中的 BGM
-3. [Vocal Remover](https://vocalremover.org/zh/) —— 用 AI 算法将声音从音乐中分离出来
-4. [ymck](https://ymck.pro/) —— 收集了全网优质、好用的网站目录
+1. [Tunefind](https://www.tunefind.com/)：查询电影、剧集和游戏中的配乐。
+2. [Vocal Remover](https://vocalremover.org/zh/)：人声和伴奏分离工具。
 
-## 八、图片视频编辑类
+## 图片处理
 
-1. [Bigjpg](https://bigjpg.com/zh) —— 一款图片无损放大工具
-2. [HAMA](https://www.hama.app/zh) —— 一款免费在线抠图工具
-3. [Photopea](https://www.photopea.com/) —— 在线版的 PS 图片编辑器
-4. [BigMP4](https://bigmp4.com/) —— 无损画面放大神器，黑白变彩色，模糊变高清
-5. [remove.bg](https://www.remove.bg/) —— 非常强大的背景快速去除工具
-6. [TinyPNG](https://tinypng.com/) —— 免费在线图片压缩工具
+1. [Bigjpg](https://bigjpg.com/zh)：图片放大和降噪。
+2. [HAMA](https://www.hama.app/zh)：在线抠图工具。
+3. [Photopea](https://www.photopea.com/)：接近 Photoshop 操作方式的在线图像编辑器。
+4. [BigMP4](https://bigmp4.com/)：视频和图片增强工具。
+5. [remove.bg](https://www.remove.bg/)：自动去除图片背景。
+6. [TinyPNG](https://tinypng.com/)：PNG、JPEG 和 WebP 图片压缩。
 
-## 九、软件下载类
+## 软件获取
 
-1. [软仓](https://ruancang.net/) —— 全套设计软件随便下载，再也不用求人啦
-2. [FossHub](http://www.fosshub.com/) —— 免费开源软件下载网站
-3. [0DayDown](http://www.0daydown.com/) —— 国外软件下载网站
-4. [奇迹秀](https://www.qijishow.com/) —— 软件收集资源站，提供各种工具和 AI 软件下载
-5. [软件SOS](https://www.rjsos.com/) —— 设计类软件下载资源站，配有使用教程
-6. [MSDN, 我告诉你](https://msdn.itellyou.cn/) —— 正版电脑系统下载网站
+软件尽量从官网、开源仓库或正规包管理器下载，避免使用来历不明的“破解版”“激活版”安装包。
 
-## 十、资源导航类
+1. [FossHub](https://www.fosshub.com/)：免费软件和开源软件下载站。
+2. [Ninite](https://ninite.com/)：批量安装常见 Windows 软件。
+3. [AlternativeTo](https://alternativeto.net/)：查找付费软件的免费或开源替代品。
+4. [Microsoft 软件下载](https://www.microsoft.com/zh-cn/software-download)：Windows 和官方安装介质入口。
 
-1. [Logohe](https://www.logohe.com/) —— 一个大而全的资源搜索网站
-2. [码力全开](https://www.maliquankai.com/) —— 品牌、设计师、独立开发者的工具资源库
-3. [三联素材](https://www.sj33.cn/) —— 一个设计师导航网站
-4. [创造狮](https://www.chuangzaoshi.com/) —— 创意设计类导航网站
+## 资源导航
 
-## 说明
+1. [Logohe](https://www.logohe.com/)：设计素材和资源搜索。
+2. [码力全开](https://www.maliquankai.com/)：开发者工具、设计资源和产品集合。
+3. [三联素材](https://www.sj33.cn/)：设计素材和教程导航。
+4. [创造狮](https://www.chuangzaoshi.com/)：创意、设计和互联网工具导航。
 
-- 原清单来源于知乎用户整理，文中已去除推广与跟踪链接；站点名称和可达性做了简单核对。
-- 部分站点可能需要合适的网络环境才能打开，若失效可留言提醒。
+## 使用建议
+
+收藏夹不需要一次塞满。可以先按“学习、办公、数据、图片、开发”建立几个文件夹，只保留自己实际会重复使用的站点。涉及文件上传、账号登录或付费转换时，先确认隐私政策、文件保留时间和导出限制。
