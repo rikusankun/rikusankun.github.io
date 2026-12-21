@@ -3,7 +3,7 @@
 mainSections   = ["post"]
 rssFullContent = true
 favicon        = "/images/favicon.png"
-description    = "陆山君（Riku Sankun / rikusankun）的个人博客「陆间山舍」：写技术、旧唱片、雨天、老电影，和后来才想明白的事。"
+description    = "陆山君（Riku Sankun）的个人博客，记录 Windows 排错、自托管工具、游戏服务器、美国生活和实际踩坑经验。"
 SortBy         = "default"
 
 [footer]
