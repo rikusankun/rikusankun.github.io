@@ -438,6 +438,13 @@ a.site-stats-item:hover {
   line-height: 1.7;
   color: var(--card-text-color-secondary);
 }
+.project-card-origin {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--card-text-color-tertiary);
+  border-left: 2px solid color-mix(in srgb, var(--card-text-color-main) 18%, transparent);
+  padding-left: 8px;
+}
 .project-card-foot {
   margin-top: auto;
   display: flex;
@@ -486,6 +493,25 @@ a.site-stats-item:hover {
   color: #2fa96b;
   background: color-mix(in srgb, #2fa96b 15%, transparent);
 }
+.project-status[data-status="维护中"] {
+  color: #2f9aa9;
+  background: color-mix(in srgb, #2f9aa9 15%, transparent);
+}
+.project-status[data-status="参考"] {
+  color: #8a93a6;
+  background: color-mix(in srgb, #8a93a6 18%, transparent);
+}
+.project-origin {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--card-text-color-tertiary);
+  border: 1px dashed color-mix(in srgb, var(--card-text-color-main) 22%, transparent);
+  white-space: nowrap;
+}
 .project-status[data-status="已放弃"] {
   color: #d9534f;
   background: color-mix(in srgb, #d9534f 14%, transparent);
@@ -510,7 +536,9 @@ a.site-stats-item:hover {
   gap: 12px;
 }
 .project-hero-tagline {
-  font-size: 1.3rem;
+  margin: 0 0 10px;
+  font-size: 1.45rem;
+  line-height: 1.6;
   color: var(--card-text-color-secondary);
 }
 .project-title {
@@ -690,4 +718,31 @@ a.site-stats-item:hover {
   .step {
     padding-left: 26px;
   }
+}
+
+/* 项目列表翻页 */
+.project-pager {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 32px 0 8px;
+    font-size: 1.4rem;
+}
+
+.project-pager-link {
+    padding: 6px 16px;
+    border-radius: var(--card-border-radius, 10px);
+    background: var(--card-background, rgba(127, 127, 127, 0.08));
+    color: var(--body-text-color, inherit);
+    transition: opacity 0.2s ease;
+
+    &:hover {
+        opacity: 0.75;
+    }
+}
+
+.project-pager-count {
+    opacity: 0.6;
+    font-variant-numeric: tabular-nums;
 }
