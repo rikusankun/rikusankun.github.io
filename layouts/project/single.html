@@ -1,0 +1,30 @@
+{{ define "body-class" }}article-page{{ end }}
+
+{{ define "main" }}
+    {{- $changes := len (findRE "\\{\\{<\\s*step" .RawContent) -}}
+    {{- $status := .Params.status | default "构思中" -}}
+    <article class="main-article project-page">
+        <header class="project-hero">
+            <div class="project-hero-top">
+                <span class="project-status" data-status="{{ $status }}">{{ $status }}</span>
+                {{ with .Params.tagline }}<span class="project-hero-tagline">{{ . }}</span>{{ end }}
+            </div>
+            <h1 class="project-title">{{ .Title }}</h1>
+            <div class="project-meta">
+                <span>建档 {{ .Date.Format "2006-01-02" }}</span>
+                <span>最近更新 {{ .Lastmod.Format "2006-01-02" }}</span>
+                <span>{{ $changes }} 次方案变更</span>
+                {{ with .Params.repo }}<a href="{{ . }}" target="_blank" rel="noopener">仓库</a>{{ end }}
+            </div>
+            {{ with .Params.tech }}
+                <div class="project-tech">
+                    {{ range . }}<span class="project-tech-pill">{{ . }}</span>{{ end }}
+                </div>
+            {{ end }}
+        </header>
+
+        {{ partial "article/components/content" . }}
+    </article>
+
+    {{ partial "footer/footer" . }}
+{{ end }}

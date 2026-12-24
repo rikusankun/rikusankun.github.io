@@ -363,3 +363,331 @@ a.site-stats-item:hover {
     justify-content: flex-start;
   }
 }
+
+// ============================================
+// 项目档案（/project/）：一项目一页，页内时间线记方案变化
+// ============================================
+.project-list-header {
+  margin-bottom: 20px;
+}
+.project-list-header .section-term {
+  margin: 0 0 6px;
+  font-size: 2.2rem;
+  line-height: 1.3;
+}
+.project-list-sub {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.8;
+  color: var(--card-text-color-secondary);
+}
+.project-empty {
+  color: var(--card-text-color-secondary);
+  font-size: 1.4rem;
+}
+
+// 项目卡片
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: var(--section-separation);
+}
+.project-card {
+  background: var(--card-background);
+  border-radius: var(--card-border-radius);
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-l1);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.project-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-l2);
+  border-color: color-mix(in srgb, var(--accent-color) 32%, transparent);
+}
+.project-card > a {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  height: 100%;
+  padding: 20px 22px;
+  color: inherit;
+  text-decoration: none;
+}
+.project-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.project-card-when {
+  font-size: 1.2rem;
+  color: var(--card-text-color-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+.project-card-title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--card-text-color-main);
+}
+.project-card-tagline {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: var(--card-text-color-secondary);
+}
+.project-card-foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: var(--card-text-color-tertiary);
+}
+.project-card-tech {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+// 状态胶囊
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.6;
+  white-space: nowrap;
+  color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color) 14%, transparent);
+}
+.project-status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.project-status[data-status="构思中"] {
+  color: #7c6cf0;
+  background: color-mix(in srgb, #7c6cf0 14%, transparent);
+}
+.project-status[data-status="搁置"] {
+  color: #8a93a6;
+  background: color-mix(in srgb, #8a93a6 18%, transparent);
+}
+.project-status[data-status="已上线"],
+.project-status[data-status="定稿"] {
+  color: #2fa96b;
+  background: color-mix(in srgb, #2fa96b 15%, transparent);
+}
+.project-status[data-status="已放弃"] {
+  color: #d9534f;
+  background: color-mix(in srgb, #d9534f 14%, transparent);
+}
+
+// 项目单页头部
+.project-hero {
+  margin: var(--card-padding) var(--card-padding) 0;
+  padding: 18px 20px;
+  border: 1px solid var(--card-separator-color);
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent-color) 9%, transparent),
+    transparent 58%
+  );
+}
+.project-hero-top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.project-hero-tagline {
+  font-size: 1.3rem;
+  color: var(--card-text-color-secondary);
+}
+.project-title {
+  margin: 10px 0 8px;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--card-text-color-main);
+}
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  font-size: 1.25rem;
+  color: var(--card-text-color-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+.project-meta a {
+  color: var(--accent-color);
+}
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.project-tech-pill {
+  padding: 2px 10px;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  color: var(--card-text-color-secondary);
+  background: color-mix(in srgb, var(--card-text-color-main) 7%, transparent);
+}
+
+// 变更时间线
+.project-page .article-content {
+  margin: var(--card-padding) 0;
+}
+.step {
+  position: relative;
+  padding: 0 0 26px 34px;
+}
+.step:last-of-type {
+  padding-bottom: 6px;
+}
+.step::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 22px;
+  bottom: 0;
+  width: 2px;
+  background: color-mix(in srgb, var(--card-text-color-main) 12%, transparent);
+}
+.step:last-of-type::before {
+  display: none;
+}
+.step-dot {
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 3px solid var(--accent-color);
+  background: var(--card-background);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-color) 10%, transparent);
+}
+.step-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+.step-badge {
+  padding: 2px 9px;
+  border-radius: 5px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color) 13%, transparent);
+}
+.step-when {
+  font-size: 1.2rem;
+  color: var(--card-text-color-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+.step-title {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+  font-weight: 650;
+  line-height: 1.55;
+  color: var(--card-text-color-main);
+}
+.step-text p {
+  margin: 0.6em 0;
+}
+.step-text p:first-child {
+  margin-top: 0;
+}
+.step-text p:last-child {
+  margin-bottom: 0;
+}
+
+// 按变更类型换色：起念紫、推翻红、定稿/上线绿、搁置灰
+.step[data-type="起念"] .step-dot {
+  border-color: #7c6cf0;
+  box-shadow: 0 0 0 4px color-mix(in srgb, #7c6cf0 12%, transparent);
+}
+.step[data-type="起念"] .step-badge {
+  color: #7c6cf0;
+  background: color-mix(in srgb, #7c6cf0 14%, transparent);
+}
+.step[data-type="推翻"] .step-dot {
+  border-color: #d9534f;
+  box-shadow: 0 0 0 4px color-mix(in srgb, #d9534f 12%, transparent);
+}
+.step[data-type="推翻"] .step-badge {
+  color: #d9534f;
+  background: color-mix(in srgb, #d9534f 14%, transparent);
+}
+.step[data-type="定稿"] .step-dot,
+.step[data-type="上线"] .step-dot {
+  border-color: #2fa96b;
+  box-shadow: 0 0 0 4px color-mix(in srgb, #2fa96b 12%, transparent);
+}
+.step[data-type="定稿"] .step-badge,
+.step[data-type="上线"] .step-badge {
+  color: #2fa96b;
+  background: color-mix(in srgb, #2fa96b 15%, transparent);
+}
+.step[data-type="搁置"] .step-dot {
+  border-color: #8a93a6;
+  box-shadow: 0 0 0 4px color-mix(in srgb, #8a93a6 14%, transparent);
+}
+.step[data-type="搁置"] .step-badge {
+  color: #8a93a6;
+  background: color-mix(in srgb, #8a93a6 18%, transparent);
+}
+
+:root[data-scheme="dark"] {
+  .project-status[data-status="构思中"],
+  .step[data-type="起念"] .step-badge {
+    color: #a99bff;
+  }
+  .step[data-type="起念"] .step-dot {
+    border-color: #a99bff;
+  }
+  .step[data-type="推翻"] .step-badge {
+    color: #ef7f78;
+  }
+  .step[data-type="推翻"] .step-dot {
+    border-color: #ef7f78;
+  }
+  .step[data-type="定稿"] .step-badge,
+  .step[data-type="上线"] .step-badge {
+    color: #4fd08c;
+  }
+  .step[data-type="定稿"] .step-dot,
+  .step[data-type="上线"] .step-dot {
+    border-color: #4fd08c;
+  }
+}
+
+@media (max-width: 767px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+  .project-hero {
+    padding: 16px 16px;
+  }
+  .project-title {
+    font-size: 2.1rem;
+  }
+  .step {
+    padding-left: 26px;
+  }
+}

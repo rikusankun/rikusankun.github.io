@@ -39,6 +39,7 @@ enableGitInfo = true
 [permalinks]
   post = '/p/:slug/'
   page = '/:slug/'
+  project = '/project/:slug/'
 
 # ============================================
 # 输出格式

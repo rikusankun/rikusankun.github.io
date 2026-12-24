@@ -8,6 +8,15 @@
     icon = "home"
 
 [[main]]
+  identifier = "project"
+  name       = "项目"
+  url        = "/project/"
+  weight     = 15
+
+  [main.params]
+    icon = "bulb"
+
+[[main]]
   identifier = "archives"
   name       = "归档"
   url        = "/archives/"

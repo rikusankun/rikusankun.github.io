@@ -1,0 +1,17 @@
+{{- $type := .Get "type" | default "调整" -}}
+{{- $when := .Get "date" -}}
+{{- $label := .Get "label" -}}
+{{- $title := .Get "title" -}}
+{{- $marker := $when -}}
+{{- if not $marker }}{{ $marker = $label }}{{ end -}}
+<section class="step" data-type="{{ $type }}">
+    <span class="step-dot" aria-hidden="true"></span>
+    <div class="step-head">
+        <span class="step-badge">{{ $type }}</span>
+        {{ with $marker }}<span class="step-when">{{ . }}</span>{{ end }}
+    </div>
+    {{ with $title }}<div class="step-title">{{ . }}</div>{{ end }}
+    <div class="step-text">
+        {{ .Inner | markdownify }}
+    </div>
+</section>
