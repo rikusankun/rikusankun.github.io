@@ -5,7 +5,7 @@ date: 2026-12-24
 lastmod: 2026-12-25
 active: "2026-12-25"
 draft: false
-status: "维护中"
+status: "已完结"
 tagline: "给不装软件的人用的员工数据报表系统"
 tech: ["Python", "SQLite", "HTML"]
 repo: "https://github.com/rikusankun/local-staff-report"
@@ -39,6 +39,10 @@ repo: "https://github.com/rikusankun/local-staff-report"
 自动备份一直在跑，缺的是往回走的路。v1.8 加了「从备份恢复」：在界面上挑一份备份，一键回到那个时间点，不用再自己去文件夹里翻文件、换文件。这是至今唯一会覆盖现有数据的功能。
 {{< /step >}}
 
+{{< step date="2026-12-25" type="定稿" title="收工，不再往下加" >}}
+v1.8 之后没留待办。录入、看板、月报、图片导出、留痕、备份与回滚这条线已经闭合，再改就是为改而改。之后再动它，只可能是真用出问题。
+{{< /step >}}
+
 ## 下一步
 
-只在有实际使用反馈时改，不做规划外的新功能。
+已完结，不再迭代。

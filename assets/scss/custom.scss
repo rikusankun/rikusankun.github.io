@@ -489,6 +489,7 @@ a.site-stats-item:hover {
   background: color-mix(in srgb, #8a93a6 18%, transparent);
 }
 .project-status[data-status="已上线"],
+.project-status[data-status="已完结"],
 .project-status[data-status="定稿"] {
   color: #2fa96b;
   background: color-mix(in srgb, #2fa96b 15%, transparent);
